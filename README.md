@@ -9,4 +9,4 @@ A Python Tkinter application that translates English words into five Nigerian la
 
 ## Developer Information
 - GitHub Username: preciousbome
-- Matric Number: [BHU/25/04/05/0088]
+- Matric Number: BHU/25/04/05/0088.
